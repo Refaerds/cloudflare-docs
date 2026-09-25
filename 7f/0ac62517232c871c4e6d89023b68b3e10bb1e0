@@ -1,0 +1,19 @@
+src/content/partials/queues/event-subscriptions/browser-run-events.mdx
+  s_15e1012bd98740::t_49d5bf228238de 29-32,62-65,89-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "7f0ac62517232c871c4e6d89023b68b3e10bb1e0",
+  "prompts": {},
+  "sessions": {
+    "s_15e1012bd98740": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_f329ed44fffertwJS62H8y5UoP",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Maryna Iholnykova <maryna@cloudflare.com>"
+    }
+  }
+}
